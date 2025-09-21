@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .about-text h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .about-image img {
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+    .company-history {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .timeline-card img {
+      border-radius: 8px;
+    }
+    .timeline-card h3 {
+      font-size: 1.2rem;
+    }
+    .timeline-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+    .timeline-nav button {
+      background: none;
+      border: none;
+      font-size: 2rem;
+      cursor: pointer;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      background: #ccc;
+      border-radius: 50%;
+      display: inline-block;
+      margin: 0 5px;
+    }
+    .dot.active {
+      background: #111;
+    }
+    .design-philosophy .quote {
+      font-size: 1.8rem;
+      border-top: 1px solid #ddd;
+      padding-top: 30px;
+    }
+    .design-image img {
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+    .design-text {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: #444;
+    }
+    .showcase .title {
+      font-size: 4rem;
+      font-weight: 800;
+    }
+    .showcase .subtitle {
+      font-size: 1.5rem;
+      color: #333;
+    }
+    .showcase img {
+      border-radius: 8px;
+    }
+    .team-member img {
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .team-member img:hover {
+      transform: scale(1.05);
+    }
+    .hero {
+      height: 75vh;
+      background: url('images/6.png') no-repeat center center/cover;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 0;
+    }
+    .hero .content {
+      position: relative;
+      z-index: 1;
+    }
+    .contact-section {
+      background: url('contact-bg.jpg') no-repeat center center/cover;
+    }
+    .title-large {
+      font-size: 7.5rem;
+    }
+    .description-text {
+      font-size: 1.5625rem;
+    }
+    @media screen and (max-width: 768px) {
+      .title-large {
+        font-size: 3rem;
+      }
+      .description-text {
+        font-size: 1rem;
+      }
+    }
+    @media screen and (max-width: 480px) {
+      .title-large {
+        font-size: 2.25rem;
+      }
+      .description-text {
+        font-size: 0.875rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="images/ima.png" alt="ARCHY Logo" height="28">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="service.html">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="project.html">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="news.html">News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- <img src="6.png" alt="Modern Architecture" class="img-fluid"> -->
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about-us py-5 bg-white">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 about-text">
+          <h1>About Us</h1>
+          <p>"Discover Our Passion for Creating Timeless and Innovative Designs"</p>
+        </div>
+        <div class="col-md-6 about-image">
+          <img src="images/15.png" alt="Architect Collage" class="img-fluid" style="height: 50vh;"> 
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company History Section -->
+  <section class="company-history py-5">
+    <div class="container">
+      <p>Archy was founded in 1936 in Chicago, USA. The company was established by Louis Skidmore and Nathaniel Owings, and later joined by John O. Merrill.</p>
+      <p>SOM has been responsible for the design of many notable buildings worldwide, including the Sears Tower (now known as Willis Tower) in Chicago, which was the world’s tallest building from 1973 to 1998. The company has also designed the John Hancock Center, One World Trade Center, and Burj Khalifa, which is currently the tallest building in the world.</p>
+      <p>Throughout its history, SOM has been recognized for its innovative designs and commitment to sustainability.</p>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline py-5 bg-light text-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 timeline-card mb-4">
+          <img src="images/17.png" alt="Archy Founding" class="img-fluid">
+          <h3>Archy Founding</h3>
+          <p>The company is founded by John Smith, an experienced architect with a passion for sustainable design.</p>
+        </div>
+        <div class="col-md-4 timeline-card mb-4">
+          <img src="images/7.png" alt="First Project" class="img-fluid">
+          <h3>Completing The First Project</h3>
+          <p>The company completes its first major project, a LEED-certified office building that sets a new standard for environmentally friendly design.<br>1973 - 1998</p>
+        </div>
+        <div class="col-md-4 timeline-card mb-4">
+          <img src="images/18.png" alt="Expanding Services" class="img-fluid">
+          <h3>Expanding Services</h3>
+          <p>The company expands its services to include interior design, and hires its first interior designer.<br>2001</p>
+        </div>
+      </div>
+
+  <!-- Design Philosophy Section -->
+  <section class="design-philosophy py-5">
+    <div class="container">
+      <h2 class="quote">"Discover Our Passion for Creating Timeless and Innovative Designs"</h2>
+      <div class="row align-items-center">
+        <div class="col-md-6 design-image">
+          <img src="images/19.png" alt="Modern house design" class="img-fluid">
+        </div>
+        <div class="col-md-6 design-text">
+          <p>We believe that good design should not only be aesthetically pleasing, but also functional and environmentally responsible. Our approach to architecture is rooted in a deep understanding of our clients’ needs and the context in which we are designing. We work closely with our clients throughout the entire design process to ensure that their vision is realized and that their space is both beautiful and practical.</p>
+        </div>
+      </div>
+    </div>
+    <br>
+    <br>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 design-image">
+          <img src="images/20.png" alt="Modern house design" class="img-fluid">
+        </div>
+        <div class="col-md-6 design-text">
+          <p>We believe that good design should not only be aesthetically pleasing, but also functional and environmentally responsible. Our approach to architecture is rooted in a deep understanding of our clients’ needs and the context in which we are designing. We work closely with our clients throughout the entire design process to ensure that their vision is realized and that their space is both beautiful and practical.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Showcase Section -->
+  <section class="showcase py-5 text-center">
+    <h1 class="title">Showcase</h1>
+    <p class="subtitle">Bringing visions to reality</p>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <img src="images/13.png" alt="Building 1" class="img-fluid" style="height: 56vh; width:50vw;">
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="images/21.png" alt="Building 2" class="img-fluid"style="height: 56vh;">
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="images/22.png" alt="Building 3" class="img-fluid" style="height: 56vh; width: 50vw;">
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="images/23.png" alt="Building 4" class="img-fluid" style="height: 56vh;">
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="images/19.png" alt="Building 5" class="img-fluid" style="height: 56vh;">
+        </div>
+        <div class="col-md-4 mb-4">
+          <img src="images/20.png" alt="Building 6" class="img-fluid" style="height: 56vh;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <div class="text-center py-4">
+    <div class="title-large">"Meet the team behind the designs"</div>
+    <hr>
+    <div class="description-text">"Our team is comprised of experienced architects, designers, and project managers who share a common goal of creating exceptional spaces."</div>
+  </div>
+  <section class="team-section py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-4 team-member mb-4">
+          <img src="images/14.png" alt="Team Member 1" class="img-fluid">
+        </div>
+        <div class="col-md-4 team-member mb-4">
+          <img src="images/15.png" alt="Team Member 2" class="img-fluid">
+        </div>
+        <div class="col-md-4 team-member mb-4">
+          <img src="images/16.png" alt="Team Member 3" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="text-center py-4">
+    <div class="service-link-container">
+      <a href="contect.html" class="service-link btn btn-link">Contact Us</a>
+    </div>
+  </div>
+
+  <!-- Stay Connected -->
+  <div class="text-center py-4">
+    <div class="title-large">"Stay Connected"</div>
+    <hr>
+ Powered by <a href="https://x.com" target="_blank">X</a>  </div>
+  <!-- Contact Section -->
+  <div class="description-text">"Stay connected with our team and never miss a design update, industry news, or special offer. Join our community of design enthusiasts."</div>
+  <!-- Call-to-Action Hero -->
+  <section class="hero d-flex align-items-center justify-content-center text-center text-white" style="height: 75vh; background: url('6.png') no-repeat center center/cover; position: relative;">
+  <div class="content" style="position: relative; z-index: 1;">
+    <h1>Have a project in mind?</h1>
+    <p>Do not hesitate to say Hello</p>
+    <a href="index.html" class="btn btn-outline-light rounded-pill px-4">Let's Talk <span>➝</span></a>
+  </div>
+  <div style="content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.4); z-index: 0;"></div>
+</section>
+
+  <!-- Contact Section -->
+  <section class="contact-section py-5">
+    <div class="container">
+      <div class="row justify-content-around">
+        <div class="col-md-4 office mb-4 bg-white bg-opacity-75 p-4 rounded">
+          <h3>Bangalore Office</h3>
+          <p>555-1234<br>info@csk.com<br>123 Main Street, Suite 200 City: Chenn<br>State: Tamilnadu</p>
+        </div>
+        <div class="col-md-4 office mb-4 bg-white bg-opacity-75 p-4 rounded">
+          <h3>Egmore Office</h3>
+          <p>+33 1 23 45 67 89<br>info@archyparis.com<br>123 Rue de la Paix, 75002 Chennai, Egmore</p>
+        </div>
+        <div class="col-md-4 office mb-4 bg-white bg-opacity-75 p-4 rounded">
+          <h3>CHENNAI PARIS</h3>
+          <p>+49 30 12345678<br>info@archyberlin.com<br>Mauerstrasse 45, 10117 Chennai, Paris</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer text-center py-3 bg-light">
+    ©2025 CSK INC. - SF
+  </footer>
+
+  <!-- Bootstrap JS and Popper.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
